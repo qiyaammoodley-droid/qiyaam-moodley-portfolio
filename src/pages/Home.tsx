@@ -208,9 +208,9 @@ export default function Home() {
                     text-ink/75
                   "
                 >
-                  Aspiring Full-Stack
+                  Junior Software
                   <br />
-                  Developer
+                  Engineer
                 </p>
 
                 <p
@@ -223,8 +223,9 @@ export default function Home() {
                     sm:text-xl
                   "
                 >
-                  I'm learning by building interfaces, APIs and
-                  products that turn ideas into something real.
+                  I build useful web applications across responsive React
+                  interfaces, TypeScript, backend APIs and
+                  database-powered features.
                 </p>
 
                 {/* Buttons */}
@@ -575,11 +576,10 @@ export default function Home() {
             <div className="space-y-7 text-base leading-8 text-ink/60">
 
               <p>
-                I'm building my way into software development
-                through practical work. My current focus is
-                full-stack web development, from responsive
-                React interfaces to backend APIs and the tools
-                that make a project maintainable.
+                I'm a Junior Software Engineer focused on building useful,
+                reliable web applications. I work across responsive
+                React interfaces, TypeScript, backend APIs and
+                database-powered features.
               </p>
 
               <p>
@@ -591,10 +591,9 @@ export default function Home() {
               </p>
 
               <p>
-                I'm still early in the journey, but that is part
-                of the point. This website is designed to grow
-                alongside me as I build more, learn more and take
-                on bigger challenges.
+                I enjoy turning project briefs into working software,
+                learning through collaboration and improving
+                applications through testing, feedback and iteration.
               </p>
 
             </div>

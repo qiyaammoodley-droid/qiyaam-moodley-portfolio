@@ -12,7 +12,7 @@ export default function ProjectDetails() {
     <p className="mt-14 font-mono text-xs text-ember">{project.eyebrow} / {project.year}</p>
     <h1 className="mt-5 font-display text-5xl font-bold tracking-tight sm:text-7xl">{project.title}</h1>
     <p className="mt-7 max-w-3xl text-lg leading-8 text-white/55">{project.longDescription}</p>
-    <div className="mt-8 flex flex-wrap gap-2">{project.stack.map(x=><span key={x} className="rounded-full border border-white/10 px-3 py-2 text-xs text-white/55">{x}</span>)}</div>
-    <div className="mt-10 flex gap-6">{project.demo && <a className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-aqua" href={project.demo} target="_blank" rel="noreferrer">Live project <ExternalLink size={14}/></a>}<a className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-white" href={project.github} target="_blank" rel="noreferrer"><Github size={14}/> View code</a></div>
+    <div className="mt-8 flex flex-wrap gap-2">{project.tech.map(x=><span key={x} className="rounded-full border border-white/10 px-3 py-2 text-xs text-white/55">{x}</span>)}</div>
+    <div className="mt-10 flex gap-6">{project.live && <a className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-aqua" href={project.live} target="_blank" rel="noreferrer">Live project <ExternalLink size={14}/></a>}<a className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-white" href={project.github} target="_blank" rel="noreferrer"><Github size={14}/> View code</a></div>
   </main>;
 }

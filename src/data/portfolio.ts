@@ -2,7 +2,7 @@ import type { Experience, Project } from "../types/portfolio";
 
 export const profile = {
   name: "Qiyaam Moodley",
-  title: "Aspiring Full-Stack Developer",
+  title: "Junior Software Engineer",
   location: "Johannesburg, South Africa",
   email: "qiyaam.moodley@gmail.com",
   phone: "(+27) 065 989 8154",
@@ -62,6 +62,92 @@ export const skills = {
 ========================================================= */
 
 export const projects: Project[] = [
+
+  /* ---------------------------------------------------------
+     00 — BIZORA CAPSTONE
+  --------------------------------------------------------- */
+
+  {
+    slug: "bizora-capstone",
+    title: "Bizora",
+    category: "Full-Stack",
+    description:
+      "A configurable business operations SaaS designed for service-based businesses.",
+    tech: ["React", "TypeScript", "Vite", "Supabase"],
+    github: "https://github.com/qiyaammoodley-droid/bizora",
+    live: "https://bizora-qiyaam.vercel.app",
+    featured: true,
+    year: "2026",
+    status: "In Progress",
+    longDescription:
+      "A capstone project focused on configurable business operations for service-based businesses. The project brings together frontend application development, typed components and a hosted application workflow.",
+    accent: "orange",
+  },
+
+  /* ---------------------------------------------------------
+     00 — SHELFWISE INVENTORY SYSTEM
+  --------------------------------------------------------- */
+
+  {
+    slug: "shelfwise-inventory-system",
+    title: "ShelfWise Inventory System",
+    category: "Full-Stack",
+    description:
+      "A collaborative inventory management platform designed to help small businesses manage products, stock movements and suppliers.",
+    tech: ["React", "TypeScript", "Tailwind CSS", "Supabase"],
+    github: "https://github.com/noluMolui/Shelfwise",
+    live: "https://shelfwise-psi.vercel.app",
+    featured: true,
+    year: "2026",
+    status: "Completed",
+    longDescription:
+      "A team full-stack project centred on practical inventory workflows for small businesses, including product catalogue management, stock movement tracking, low-stock visibility and supplier management.",
+    accent: "aqua",
+  },
+
+  /* ---------------------------------------------------------
+     00 — MOMENTUM
+  --------------------------------------------------------- */
+
+  {
+    slug: "momentum",
+    title: "Momentum",
+    category: "Full-Stack",
+    description:
+      "A personal growth and goal management application for organising goals, tasks, habits and weekly progress.",
+    tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Supabase"],
+    github: "https://github.com/qiyaammoodley-droid/momentum",
+    live: "",
+    featured: true,
+    year: "2026",
+    status: "In Progress",
+    longDescription:
+      "A personal application developed around goal setting and consistent progress, with features planned around goals, tasks, habits, completions and weekly reviews.",
+    accent: "violet",
+  },
+
+  /* ---------------------------------------------------------
+     00 — SEAT RESERVATION SYSTEM
+  --------------------------------------------------------- */
+
+  {
+    slug: "seat-reservation-system",
+    title: "Seat Reservation System",
+    category: "JavaScript",
+    description:
+      "A reservation-focused application built to practise booking workflows and interactive application logic.",
+    tech: ["JavaScript", "HTML", "CSS"],
+    github: "https://github.com/qiyaammoodley-droid/seat-reservation-system",
+    live: "",
+    featured: false,
+    year: "2026",
+    status: "Completed",
+    longDescription:
+      "A practical reservation project focused on representing seat selection and reservation interactions in a web application.",
+    accent: "orange",
+  },
+
+
 
   /* ---------------------------------------------------------
      01 — RIVERSIDE COMMUNITY HUB

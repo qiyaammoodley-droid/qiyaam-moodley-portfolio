@@ -2,7 +2,7 @@ import { projects, skills } from "../data/portfolio";
 
 test("portfolio contains real projects", () => {
   expect(projects.length).toBeGreaterThanOrEqual(4);
-  expect(projects.every(project => project.title && project.stack.length > 0)).toBe(true);
+  expect(projects.every(project => project.title && project.tech.length > 0)).toBe(true);
 });
 
 test("core Melsoft technologies are represented", () => {
